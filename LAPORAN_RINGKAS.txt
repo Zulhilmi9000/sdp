@@ -1,0 +1,36 @@
+LAPORAN RINGKAS SISTEM DIREKTORI PELAJAR ONLINE
+
+1. TAJUK PROJEK
+Sistem Direktori Pelajar Online
+
+2. TUJUAN PROJEK
+Membangunkan aplikasi web untuk mendaftar dan memaparkan maklumat pelajar secara online dengan menggunakan pangkalan data.
+
+3. STRUKTUR FOLDER
+sistem_direktori_pelajar/
+- index.php
+- config/db.php
+- pages/simpan.php
+- assets/css/style.css
+- assets/js/script.js
+- database/database.sql
+
+4. FUNGSI SISTEM
+- Halaman Home mempunyai tajuk sistem, logo dan menu navigasi.
+- Halaman Tentang Sistem mengandungi tujuan, objektif, visi dan misi.
+- Halaman Daftar Pelajar mempunyai borang nama, email dan program dengan atribut required.
+- Data pelajar dihantar dan disimpan ke pangkalan data MySQL.
+- Senarai pelajar dipaparkan dalam bentuk kad.
+- Halaman Hubungi Kami mengandungi alamat, telefon, email, media sosial dan waktu operasi.
+
+5. UJIAN DAN PENGESAHAN
+- Semua pautan menu diuji dan berfungsi.
+- CSS dan JavaScript disambungkan dengan betul.
+- Tiada missing image kerana logo dibina menggunakan CSS.
+- Borang tidak boleh dihantar jika maklumat wajib tidak diisi.
+- Sistem responsif pada desktop, tablet dan telefon.
+
+6. CARA RUN SISTEM
+- Import database/database.sql ke phpMyAdmin.
+- Letakkan folder projek dalam htdocs jika menggunakan XAMPP.
+- Buka http://localhost/sistem_direktori_pelajar/
